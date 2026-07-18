@@ -1,0 +1,5 @@
+/Volumes/IPOD
+/Volumes/IPOD/iPod_Control
+/Volumes/IPOD/iPod_Control/iTunes
+/Volumes/IPOD/iPod_Control/iTunes/firsttime
+/Volumes/IPOD/.Spotlight-V100

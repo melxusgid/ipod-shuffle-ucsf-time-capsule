@@ -1,0 +1,41 @@
+Class Name: CRawDiskImage
+Size Information:
+	Total Bytes: 1015021568
+	Compressed Ratio: 1
+	Sector Count: 1982464
+	Total Non-Empty Bytes: 1015021568
+	Compressed Bytes: 1015021568
+	Total Empty Bytes: 0
+Checksum Type: none
+Format: UDRW
+partitions:
+	partition-scheme: none
+	block-size: 512
+	appendable: false
+	partitions:
+		0:
+			partition-name: whole disk
+			partition-start: 0
+			partition-synthesized: true
+			partition-length: 1982464
+			partition-hint: DOS_FAT_32
+			partition-filesystems:
+				FAT32: IPOD
+	burnable: false
+Format Description: raw read/write
+Checksum Value: 
+Properties:
+	Encrypted: false
+	Kernel Compatible: true
+	Checksummed: false
+	Software License Agreement: false
+	Partitioned: false
+	Compressed: no
+Segments:
+	0: /Users/rotaryphone/Agents/Agent-Shared/deliverables/ipod-shuffle-ucsf-20260718/ipod-shuffle-ucsf-20260718.dmg
+Backing Store Information:
+	URL: file:///Users/rotaryphone/Agents/Agent-Shared/deliverables/ipod-shuffle-ucsf-20260718/ipod-shuffle-ucsf-20260718.dmg
+	Name: ipod-shuffle-ucsf-20260718.dmg
+	Class Name: CBSDBackingStore
+Resize limits (per hdiutil resize -limits):
+1982464	1982464	1982464

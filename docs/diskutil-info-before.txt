@@ -1,0 +1,40 @@
+   Device Identifier:         disk12
+   Device Node:               /dev/disk12
+   Whole:                     Yes
+   Part of Whole:             disk12
+   Device / Media Name:       iPod
+
+   Volume Name:               IPOD
+   Mounted:                   Yes
+   Mount Point:               /Volumes/IPOD
+
+   Content (IOContent):       None
+   File System Personality:   MS-DOS FAT32
+   Type (Bundle):             msdos
+   Name (User Visible):       MS-DOS (FAT32)
+
+   OS Can Be Installed:       No
+   Media Type:                iPod
+   Protocol:                  USB
+   SMART Status:              Not Supported
+   Volume UUID:               B543E670-E16E-324D-962B-52EEA016D7F8
+
+   Disk Size:                 1.0 GB (1015021568 Bytes) (exactly 1982464 512-Byte-Units)
+   Device Block Size:         2048 Bytes
+
+   Volume Total Space:        1.0 GB (1013972992 Bytes) (exactly 1980416 512-Byte-Units)
+   Volume Used Space:         1.6 MB (1638400 Bytes) (exactly 3200 512-Byte-Units) (0.2%)
+   Volume Free Space:         1.0 GB (1012334592 Bytes) (exactly 1977216 512-Byte-Units) (99.8%)
+   Allocation Block Size:     8192 Bytes
+
+   Media OS Use Only:         No
+   Media Read-Only:           No
+   Volume Read-Only:          No
+
+   Device Location:           External
+   Removable Media:           Removable
+   Media Removal:             Software-Activated
+
+   Solid State:               Info not available
+   Virtual:                   No
+

@@ -1,0 +1,1 @@
+/Users/rotaryphone/Agents/Agent-Shared/deliverables/ipod-shuffle-ucsf-20260718/ipod-shuffle-ucsf-20260718.dmg: DOS/MBR boot sector, code offset 0x58+2, OEM-ID "MSDOS5.0", Bytes/sector 2048, sectors/cluster 4, Media descriptor 0xf8, sectors/track 63, heads 255, sectors 495616 (volumes > 32 MB), FAT (32 bit), sectors/FAT 242, serial number 0x9c096369, unlabeled

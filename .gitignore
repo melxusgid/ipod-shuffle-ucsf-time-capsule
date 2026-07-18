@@ -1,0 +1,14 @@
+# Keep giant disk images out of git history.
+*.img
+*.dmg
+*.iso
+*.raw
+
+# macOS noise
+.DS_Store
+.Spotlight-V100
+.Trashes
+.fseventsd
+
+# Local photo staging before privacy review
+photos/private/
