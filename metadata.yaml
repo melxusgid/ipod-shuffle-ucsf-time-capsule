@@ -1,0 +1,27 @@
+title: UCSF iPod Shuffle Time Capsule
+type: physical-digital artifact archive
+device:
+  family: Apple iPod shuffle
+  capacity_bytes: 1015021568
+  volume_name: IPOD
+  filesystem: FAT32
+  notable_paths:
+    - iPod_Control/iTunes/firsttime
+provenance:
+  acquisition: garage sale
+  acquisition_price_usd: 10
+  condition: boxed / apparently unused at first inspection
+  engraving: UCSF staff-appreciation context
+image:
+  filename: ipod-shuffle-ucsf-20260718.raw.img
+  size_bytes: 1015021568
+  sha256: cd7c5c82607ea0718b11e34cab567019bc0f692d5857c3c112ac5984d709c2b8
+repository_policy:
+  raw_image_in_git: false
+  recommended_binary_distribution:
+    - GitHub Release asset
+    - Internet Archive item
+    - local offline archive
+not_affiliated_with:
+  - Apple
+  - UCSF

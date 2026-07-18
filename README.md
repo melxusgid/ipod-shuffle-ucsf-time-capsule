@@ -47,7 +47,10 @@ Most old iPods get restored, synced, or recycled before anyone captures their fi
 │   ├── hdiutil-imageinfo.txt
 │   ├── hdiutil-create.log
 │   ├── image-size.txt
+│   ├── PHOTO_SHOTLIST.md
+│   ├── PUBLISHING.md
 │   └── SHA256SUMS.txt
+├── metadata.yaml
 ├── scripts/
 │   └── verify-image.sh
 └── artifacts/
@@ -85,6 +88,10 @@ hdiutil create -srcdevice /dev/disk12 -format UDRW -o ipod-shuffle-ucsf-20260718
 ```
 
 `hdiutil imageinfo` reports the result as `Format: UDRW`, `Format Description: raw read/write`, uncompressed, with a whole-disk synthesized FAT32 partition. The image byte size matches the device size exactly: 1,015,021,568 bytes.
+
+## Publishing / photo checklist
+
+See [`docs/PHOTO_SHOTLIST.md`](docs/PHOTO_SHOTLIST.md) and [`docs/PUBLISHING.md`](docs/PUBLISHING.md).
 
 ## Interesting follow-up work
 
