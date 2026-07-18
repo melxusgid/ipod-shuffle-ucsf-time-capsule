@@ -1,2 +1,2 @@
-cd7c5c82607ea0718b11e34cab567019bc0f692d5857c3c112ac5984d709c2b8  /Users/rotaryphone/Agents/Agent-Shared/deliverables/ipod-shuffle-ucsf-20260718/ipod-shuffle-ucsf-20260718.raw.img
-cd7c5c82607ea0718b11e34cab567019bc0f692d5857c3c112ac5984d709c2b8  /Users/rotaryphone/Agents/Agent-Shared/deliverables/ipod-shuffle-ucsf-20260718/ipod-shuffle-ucsf-20260718.dmg
+cd7c5c82607ea0718b11e34cab567019bc0f692d5857c3c112ac5984d709c2b8  artifacts/ipod-shuffle-ucsf-20260718.raw.img
+cd7c5c82607ea0718b11e34cab567019bc0f692d5857c3c112ac5984d709c2b8  artifacts/ipod-shuffle-ucsf-20260718.dmg

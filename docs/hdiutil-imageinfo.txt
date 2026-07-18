@@ -32,9 +32,9 @@ Properties:
 	Partitioned: false
 	Compressed: no
 Segments:
-	0: /Users/rotaryphone/Agents/Agent-Shared/deliverables/ipod-shuffle-ucsf-20260718/ipod-shuffle-ucsf-20260718.dmg
+	0: artifacts/ipod-shuffle-ucsf-20260718.dmg
 Backing Store Information:
-	URL: file:///Users/rotaryphone/Agents/Agent-Shared/deliverables/ipod-shuffle-ucsf-20260718/ipod-shuffle-ucsf-20260718.dmg
+	URL: file://./artifacts/ipod-shuffle-ucsf-20260718.dmg
 	Name: ipod-shuffle-ucsf-20260718.dmg
 	Class Name: CBSDBackingStore
 Resize limits (per hdiutil resize -limits):

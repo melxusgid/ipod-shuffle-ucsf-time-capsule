@@ -22,7 +22,7 @@ Good for pairing the exact image with a tagged repo state.
 ```bash
 git tag v0.1.0
 git push origin main --tags
-gh release create v0.1.0   /Users/rotaryphone/Agents/Agent-Shared/deliverables/ipod-shuffle-ucsf-20260718/ipod-shuffle-ucsf-20260718.raw.img   --title "Initial iPod shuffle preservation image"   --notes "SHA-256: cd7c5c82607ea0718b11e34cab567019bc0f692d5857c3c112ac5984d709c2b8"
+gh release create v0.1.0   artifacts/ipod-shuffle-ucsf-20260718.raw.img   --title "Initial iPod shuffle preservation image"   --notes "SHA-256: cd7c5c82607ea0718b11e34cab567019bc0f692d5857c3c112ac5984d709c2b8"
 ```
 
 ### Option B: Internet Archive
