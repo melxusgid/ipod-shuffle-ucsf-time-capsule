@@ -2,6 +2,9 @@
 
 ## Recommended GitHub setup
 
+This repo is designed to be public as a metadata and verification package. The raw disk image should not be committed to normal git history.
+
+
 Create a public repo under the user handle only if you want this artifact publicly discoverable:
 
 ```bash

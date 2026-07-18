@@ -1,76 +1,93 @@
 # UCSF iPod Shuffle Time Capsule
 
-[![License: CC0-1.0](https://img.shields.io/badge/license-CC0--1.0-lightgrey.svg)](LICENSE)
-![Device](https://img.shields.io/badge/device-iPod%20shuffle%201GB-blue)
-![Archive](https://img.shields.io/badge/archive-time%20capsule-teal)
-![Status](https://img.shields.io/badge/status-preserved-brightgreen)
+<p align="center">
+  <img alt="Archive status" src="https://img.shields.io/badge/archive-preserved-0f766e?style=for-the-badge">
+  <img alt="Object type" src="https://img.shields.io/badge/object-iPod%20shuffle%201GB-2563eb?style=for-the-badge">
+  <img alt="Era" src="https://img.shields.io/badge/era-mid--2000s-64748b?style=for-the-badge">
+  <img alt="License" src="https://img.shields.io/badge/license-CC0--1.0-f8fafc?style=for-the-badge">
+</p>
 
-A tiny preservation repo for a new-old-stock 1GB Apple iPod shuffle found boxed at a garage sale for $10, with UCSF staff-appreciation engraving. The device appears effectively unused: when first inspected it contained only the stock `iPod_Control/iTunes/firsttime` marker plus macOS-created Spotlight metadata.
+<p align="center">
+  <strong>A boxed 1GB iPod shuffle, UCSF-engraved, imaged before sync/restore.</strong><br>
+  A tiny digital preservation package for a garage-sale artifact from the iPod era.
+</p>
 
-This is not an Apple or UCSF project. It is an independent personal archive of a physical artifact from the mid-2000s iPod era.
+---
 
-## Why this exists
+## Object label
 
-Most old iPods get restored, synced, or recycled before anyone captures their first-mount state. This repo treats the shuffle like a small digital artifact:
-
-- preserve the original block-device image before modern sync software changes it
-- document the volume layout and metadata
-- leave a reproducible verification trail
-- keep the large raw image out of git while making its hash and provenance public
-
-## Device snapshot
-
-| Field | Value |
+| Field | Record |
 |---|---|
-| Device | Apple iPod shuffle, 1GB class |
-| Volume name | `IPOD` |
-| macOS device | `/dev/disk12` at imaging time |
-| Mount point | `/Volumes/IPOD` |
+| Object | Apple iPod shuffle, 1GB class |
+| Context | UCSF staff-appreciation engraving, according to acquisition story |
+| Acquisition | Garage sale, USD $10 |
+| Condition | Boxed, apparently unused at first inspection |
+| First observed volume | `IPOD` |
 | Filesystem | FAT32 / MS-DOS |
-| Size | 1,015,021,568 bytes |
-| Used at inspection | ~1.6 MB |
-| Notable stock path | `iPod_Control/iTunes/firsttime` |
-| Raw image SHA-256 | `cd7c5c82607ea0718b11e34cab567019bc0f692d5857c3c112ac5984d709c2b8` |
+| Captured size | `1,015,021,568 bytes` |
+| Notable original path | `iPod_Control/iTunes/firsttime` |
+| Preservation hash | `cd7c5c82607ea0718b11e34cab567019bc0f692d5857c3c112ac5984d709c2b8` |
 
-## Repository contents
+This repository is a museum tag, field notebook, and verification kit for the device. The large raw disk image is intentionally not committed to normal git history.
 
-```text
-.
-├── README.md
-├── LICENSE
-├── .gitignore
-├── docs/
-│   ├── diskutil-info-before.txt
-│   ├── volume-tree-before.txt
-│   ├── file-identification.txt
-│   ├── first-512-bytes.txt
-│   ├── hdiutil-imageinfo.txt
-│   ├── hdiutil-create.log
-│   ├── image-size.txt
-│   ├── PHOTO_SHOTLIST.md
-│   ├── PUBLISHING.md
-│   └── SHA256SUMS.txt
-├── metadata.yaml
-├── scripts/
-│   └── verify-image.sh
-└── artifacts/
-    └── README.md
-```
+> Independent personal archive. Not affiliated with, sponsored by, or endorsed by Apple or UCSF.
 
-## Raw image
+---
 
-The raw image is intentionally **not committed to git** because it is about 968 MiB and GitHub normal git history is the wrong place for a disk image. If published, put it in a GitHub Release, Internet Archive item, or local archive storage.
+## Why preserve a blank iPod?
 
-Local preserved image path at creation time:
+Because blank is still a state.
+
+Most old iPods are restored, synced, sold, recycled, or thrown into a drawer before anyone captures what they looked like at first mount. This one appears to have sat unused for roughly two decades: boxed, engraved, and still carrying the tiny `firsttime` marker that tells iTunes/Finder it has not been set up in the ordinary way.
+
+That makes it a clean control sample for:
+
+- iPod shuffle filesystem and database reverse engineering
+- comparison with used/childhood iPods
+- documentation of institutional tech-gift culture from the mid-2000s
+- preservation of the small, weird edge cases of consumer hardware history
+
+---
+
+## Preservation record
+
+The connected iPod appeared as a whole USB iPod media device on macOS:
 
 ```text
-/Users/rotaryphone/Agents/Agent-Shared/deliverables/ipod-shuffle-ucsf-20260718/ipod-shuffle-ucsf-20260718.raw.img
+Device:      /dev/disk12
+Mount point: /Volumes/IPOD
+Media type:  iPod
+Protocol:    USB
+Filesystem:  FAT32 / MS-DOS
+Size:        1,015,021,568 bytes
 ```
 
-Verify it with:
+Directory tree before imaging:
 
-```bash
-scripts/verify-image.sh /path/to/ipod-shuffle-ucsf-20260718.raw.img
+```text
+/Volumes/IPOD
+/Volumes/IPOD/iPod_Control
+/Volumes/IPOD/iPod_Control/iTunes
+/Volumes/IPOD/iPod_Control/iTunes/firsttime
+/Volumes/IPOD/.Spotlight-V100
+```
+
+The `.Spotlight-V100` directory is disclosed as a modern macOS mount side effect. This repo preserves the **observed first-inspection state**, not a fictional untouched factory state.
+
+---
+
+## Raw image verification
+
+Expected image:
+
+```text
+ipod-shuffle-ucsf-20260718.raw.img
+```
+
+Expected size:
+
+```text
+1,015,021,568 bytes
 ```
 
 Expected SHA-256:
@@ -79,41 +96,97 @@ Expected SHA-256:
 cd7c5c82607ea0718b11e34cab567019bc0f692d5857c3c112ac5984d709c2b8
 ```
 
+Verify a local copy:
+
+```bash
+scripts/verify-image.sh /path/to/ipod-shuffle-ucsf-20260718.raw.img
+```
+
+Expected output:
+
+```text
+OK: image matches expected size and SHA-256
+```
+
+---
+
+## Repository map
+
+```text
+.
+├── README.md                         # exhibit label + preservation summary
+├── LICENSE                           # CC0 for original repo text/scripts
+├── metadata.yaml                     # machine-readable archive card
+├── docs/
+│   ├── ARCHIVE_RECORD.md             # fuller preservation notes
+│   ├── PHOTO_SHOTLIST.md             # photos to take before final publication
+│   ├── PUBLISHING.md                 # release / Internet Archive notes
+│   ├── diskutil-info-before.txt      # macOS device metadata
+│   ├── volume-tree-before.txt        # first-inspection tree
+│   ├── file-identification.txt       # `file` output for the image
+│   ├── first-512-bytes.txt           # FAT32 boot-sector excerpt
+│   ├── hdiutil-imageinfo.txt         # image format proof
+│   ├── image-size.txt                # captured byte size
+│   └── SHA256SUMS.txt                # hash manifest
+├── scripts/
+│   └── verify-image.sh               # size + SHA-256 verifier
+└── artifacts/
+    └── README.md                     # why the raw image is not in git
+```
+
+---
+
 ## Imaging method
 
-Direct `dd` reads from `/dev/rdisk12` and `/dev/disk12` were blocked by macOS device permissions in the Hermes session. The successful capture used macOS `hdiutil` against the unmounted whole device:
+Direct `dd` reads from `/dev/rdisk12` and `/dev/disk12` were blocked by macOS device permissions in the capture environment. The successful capture used macOS `hdiutil` against the unmounted whole device:
 
 ```bash
 hdiutil create -srcdevice /dev/disk12 -format UDRW -o ipod-shuffle-ucsf-20260718
 ```
 
-`hdiutil imageinfo` reports the result as `Format: UDRW`, `Format Description: raw read/write`, uncompressed, with a whole-disk synthesized FAT32 partition. The image byte size matches the device size exactly: 1,015,021,568 bytes.
+`hdiutil imageinfo` reports:
 
-## Publishing / photo checklist
+```text
+Format: UDRW
+Format Description: raw read/write
+Compressed: no
+Sector Count: 1982464
+```
 
-See [`docs/PHOTO_SHOTLIST.md`](docs/PHOTO_SHOTLIST.md) and [`docs/PUBLISHING.md`](docs/PUBLISHING.md).
+The resulting image byte size matches the device size exactly.
 
-## Interesting follow-up work
-
-- Photograph the box, charger, engraving, insert cards, and serial-number labels.
-- Add a `photos/` folder or GitHub Release attachment with privacy-reviewed images.
-- Capture USB descriptors from `system_profiler SPUSBDataType` / `ioreg`.
-- Use this untouched unit as the control sample for iPod shuffle database reverse engineering.
-- Later, image the childhood shuffle before syncing/restoring it and compare the two filesystems.
+---
 
 ## Known limits
 
-| Limit | Detail | Workaround |
+| Limit | Detail | Handling |
 |---|---|---|
-| No raw image in git | The image is ~968 MiB. | Publish it as a Release asset or keep it in local/offline storage. |
-| Spotlight touched the volume | `.Spotlight-V100` exists from macOS mounting. | The image preserves the actual first inspected state, not a hypothetical pristine factory state. |
-| Device generation not fully proven here | 1GB + age strongly suggests early iPod shuffle, but this repo currently preserves storage metadata only. | Add photos/model number/USB descriptors. |
-| No affiliation | UCSF engraving is provenance context, not endorsement. | Keep wording factual and unofficial. |
+| Raw image not in git | The image is ~968 MiB; normal git history is the wrong storage layer. | Keep the hash here; publish the binary as a release asset, Internet Archive item, or offline archive. |
+| Modern mount side effects | macOS created `.Spotlight-V100`. | Disclosed plainly; preserved observed state. |
+| Model not proven by teardown | This repo uses storage metadata and acquisition context, not a physical teardown. | Add model-number photos and USB descriptors later. |
+| UCSF mark context | Engraving is artifact provenance, not endorsement. | Keep language factual and unofficial. |
+
+---
+
+## Future additions
+
+- Privacy-reviewed photos of the box, engraving, charger, and inserts.
+- USB descriptor dump.
+- A comparison image/manifest from the childhood iPod shuffle before restoring or syncing it.
+- A small writeup on iPod shuffle database diffs after controlled sync tests.
+
+---
 
 ## Corrections & changes
 
-If new evidence changes the device model, date, or provenance story, update this section with the date and correction instead of silently rewriting the story.
+If future evidence changes the device generation, date, or acquisition/provenance details, add a dated correction here rather than silently rewriting the story.
 
-## Footer
+---
 
-[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-support-yellow?logo=buymeacoffee)](https://www.buymeacoffee.com/)
+<p align="center">
+  <em>Small objects remember whole eras if you image them before the software “fixes” them.</em>
+</p>
+
+<p align="center">
+  <a href="https://www.buymeacoffee.com/"><img alt="Buy Me a Coffee" src="https://img.shields.io/badge/Buy%20Me%20a%20Coffee-support-yellow?logo=buymeacoffee"></a>
+</p>
